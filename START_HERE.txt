@@ -1,0 +1,49 @@
+========================================
+AUDIO PLAYER - WINDOWS SETUP
+========================================
+
+EASY SETUP (3 STEPS):
+---------------------
+
+1. Make sure Python is installed on Windows
+   - Download from: https://www.python.org/downloads/
+   - IMPORTANT: Check "Add Python to PATH" during installation
+
+2. Double-click: BUILD_ON_WINDOWS.bat
+   - This will create a portable AudioPlayer.exe
+
+3. Add your MP3 file:
+   - Go to the "dist" folder
+   - Place your MP3 file there and name it "audio.mp3"
+   - Run AudioPlayer.exe
+
+RUNNING ON STARTUP:
+-------------------
+- Press Win+R
+- Type: shell:startup
+- Press Enter
+- Create a shortcut to AudioPlayer.exe in that folder
+
+ALTERNATIVE (No EXE build):
+---------------------------
+If you don't want to build an EXE:
+1. Run: setup.bat
+2. Place audio.mp3 in this folder
+3. Run: start_hidden.bat (for background mode)
+
+CONFIGURATION:
+--------------
+Edit audio_player.py to change:
+- MP3_FILE: Your audio file name (line 7)
+- INTERVAL_MINUTES: How often to play (line 8)
+
+STOPPING THE PROGRAM:
+---------------------
+Open Task Manager (Ctrl+Shift+Esc) and end:
+- AudioPlayer.exe (if using EXE)
+- python.exe or pythonw.exe (if using Python directly)
+
+SUPPORT:
+--------
+If you have issues, make sure Python is properly installed
+and added to your system PATH.
